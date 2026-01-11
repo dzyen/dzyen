@@ -1,38 +1,38 @@
-## Hi there, I'm Dizzy 👋
+# Hi there, I'm Dizzy 👋
 
-### 🧬 Biologist Turned Data Scientist
+## 🧬 Biologist Turned Data Scientist
 I believe you can learn anything you put your mind to ! 
 
-### 🎪 About Me
+## 🎪 About Me
 My interest in computer science started in school. With my extracurricular club, I participated in the First Lego League, where we even made it to the Central European Finale in Munich ! 
 Now, after graduating university with a Master's Degree in Biology, I want to merge my academic background with my passion for cs and fully breach into the world of Data Science.
 
-### 🛠 Tech Stack
-#### 💻 Programming & Data Science
+## 🛠 Tech Stack
+### 💻 Programming & Data Science
 * Languages: Python, SQL, R (Basics)
 * ML & Modeling: Scikit-learn, TensorFlow, Keras, XGBoost, NLP, PCA, RAG
 * Data Engineering: Pandas, NumPy, Matplotlib, Seaborn, Plotly, Unix, Git, GitHub
 * Infrastructure: HPC Basics, Virtual Environments, Docker Basics
 
-#### 🔬 Scientific & Domain Expertise
+### 🔬 Scientific & Domain Expertise
 * Wet Lab: Laboratory Techniques, Molecular Biology, Biochemistry
 * Bioinformatics: NGS Data Analysis, Genomic Pipelines
 
-### 📌 Featured Projects
-#### 🔍 Fraud Detection in Utility Consumption
+## 📌 Featured Projects
+### 🔍 Fraud Detection in Utility Consumption
 _Zindi Competition · Oct 2025_
 Built a fraud classification model under a one-week constraint.
 * Engineered modular ML pipelines (XGBoost & Random Forest)
 * Implemented reproducible training/inference workflows
 
-#### 🏠 King County Housing Market Analysis
+### 🏠 King County Housing Market Analysis
 _EDA Project · Sep 2025_
 Performed exploratory analysis on 21,000+ property records to derive client recommendations.
 * Formulated and tested data-driven hypotheses on pricing and location
 * Built a client-specific property recommendation engine
 * Created interactive visualizations with Plotly & Seaborn
 
-#### 🏭 EU Steel Industry Decarbonization Analytics
+### 🏭 EU Steel Industry Decarbonization Analytics
 _Integrated Data & NLP Project · Dec 2025_
 Analyzed emissions data and ~200 corporate sustainability reports (2013–2024).
 * Found that 79% of emissions variance is driven by production technology
