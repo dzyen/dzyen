@@ -19,13 +19,13 @@ Now, after graduating university with a Master's Degree in Biology, I want to me
 * Bioinformatics: NGS Data Analysis, Genomic Pipelines
 
 ## 📌 Featured Projects
-### 🔍 Fraud Detection in Utility Consumption
+### 🔍 [Fraud Detection in Utility Consumption](https://github.com/dzyen/zindi_fraud_detection_challenge)
 _Zindi Competition · Oct 2025_
 Built a fraud classification model under a one-week constraint.
 * Engineered modular ML pipelines (XGBoost & Random Forest)
 * Implemented reproducible training/inference workflows
 
-### 🏠 King County Housing Market Analysis
+### 🏠 [King County Housing Market Analysis](https://github.com/dzyen/ds-nf-eda-project)
 _EDA Project · Sep 2025_
 Performed exploratory analysis on 21,000+ property records to derive client recommendations.
 * Formulated and tested data-driven hypotheses on pricing and location
