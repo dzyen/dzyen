@@ -1,7 +1,7 @@
 # Hi there, I'm Dizzy 👋
 
 ## 🧬 Biologist Turned Data Scientist
-I believe you can learn anything you put your mind to ! 
+I believe you can learn anything you put your mind to ! Just gotta be a little delusional and you can figure anything out ez.
 
 ## 🎪 About Me
 My interest in computer science started in school. With my extracurricular club, I participated in the First Lego League, where we even made it to the Central European Finale in Munich ! 
